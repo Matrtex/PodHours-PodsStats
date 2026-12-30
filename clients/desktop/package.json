@@ -25,7 +25,7 @@
     "temp": {
       "rimraf": "^6.1.4"
     },
-    "minimatch": "^11.0.12",
+    "minimatch": "^11.0.31",
     "dir-compare": {
       "minimatch": "^3.1.5"
     },
